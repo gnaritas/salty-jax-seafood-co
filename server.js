@@ -91,7 +91,7 @@ const server = http.createServer((req, res) => {
       const fail = (err2) => {
         console.error('MAILERR ' + err2);
         res.writeHead(502, { 'Content-Type': 'text/html; charset=utf-8' });
-        res.end('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Try again</title><meta name="robots" content="noindex"></head><body><h1>We could not send that right now</h1><p>Please try again in a moment, or call (570) 261-4180.</p><p><a href="/contact">Back to the form</a></p></body></html>');
+        res.end('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Try again</title><meta name="robots" content="noindex"></head><body><h1>We could not send that right now</h1><p>Please try again in a moment, or email us at saltyjaxseafoodco@gmail.com.</p><p><a href="/contact">Back to the form</a></p></body></html>');
       };
       if (!key) return fail('BREVO_API_KEY not set');
       fetch('https://api.brevo.com/v3/smtp/email', {
