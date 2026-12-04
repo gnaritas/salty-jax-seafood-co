@@ -1,0 +1,74 @@
+{
+ "slug": "salty-jax-seafood-co",
+ "biz": "Salty Jax Seafood Co.",
+ "matched_name": "Salty Jax Seafood Co.",
+ "matched_addr": "6835 Washington Ave Suite C, Ocean Springs, MS 39564",
+ "fid": null,
+ "source": "facebook-page-owner-published (instagram checked; NO Google listing — GBP probe returns only other tenants, address maps to another business)",
+ "harvested": "2026-12-03T16:48:26-0800",
+ "signage_note": "4 shipped photos all owner-published on own FB Page tagged 'at Salty Jax Seafood Co.' (posts 2026-12-01/02/03): 3 carry legible '@Salty Jax Seafood Co.' handle watermark (verified legible post-800px recompress via vision); 1 is interior of own new dining room (caption names the space: mural booked, exterior sign install within a week, 2026-12-02). Only foreign brand names in frame are product/appliance brands (Deep River Snacks chip bags, Coca-Cola cooler) — not business signage. Zero HOLD triggers. No exterior shipped: owner says the facade sign is not yet installed (2026-12-02 caption); the only 6835-address storefront photo found (IG 2026-07-29, owners holding 'SALTY JAX SEAFOOD CO. COMING SOON' banner) is EXCLUDED because the building's overhead sign reads BIG BANG BOBA (former tenant, pre-occupancy era) — signage-mismatch rule (brick-barrel-cheney precedent).",
+ "count": 6,
+ "gallery_eligible": 4,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 126026,
+   "w": 800,
+   "h": 1066,
+   "sha256": "3c90d269fa2f8eaf",
+   "verdict": "MATCH — interior of own new dining room toward service counter + menu board; posted 'at Salty Jax Seafood Co.' 2026-12-02 with caption describing their space; only legible brand in frame is Coca-Cola cooler (product brand); no foreign business signage",
+   "source_url": "https://www.facebook.com/saltyjaxseafoodco/posts/1158498940263507",
+   "cdn_path": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.99422-6/936448308_2257801204783603_5667281678310399107_n.png"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 116329,
+   "w": 800,
+   "h": 668,
+   "sha256": "f71bfd9b1bb5b338",
+   "verdict": "MATCH — '@Salty Jax Seafood Co.' handle watermark legible (verified post-recompress); own lobster-roll takeout boxes; chip bags = Deep River Snacks product brand, not business signage",
+   "source_url": "https://www.facebook.com/saltyjaxseafoodco/posts/1159168023529932",
+   "cdn_path": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935412872_1159168530196548_6989139513820613733_n.jpg"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 118263,
+   "w": 800,
+   "h": 601,
+   "sha256": "5be562f1125b4e05",
+   "verdict": "MATCH — '@Salty Jax Seafood Co.' handle watermark legible; own lobster-roll tray with potato salad + butter; no foreign business names in frame",
+   "source_url": "https://www.facebook.com/saltyjaxseafoodco/posts/1158013040312097",
+   "cdn_path": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931884503_1158013676978700_5727401669977180421_n.jpg"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 117624,
+   "w": 800,
+   "h": 1065,
+   "sha256": "d7bd5d7020b6b9ed",
+   "verdict": "MATCH — '@Salty Jax Seafood Co.' handle watermark legible; own open-faced lobster plates on expo pass; no foreign business names in frame",
+   "source_url": "https://www.facebook.com/saltyjaxseafoodco/posts/1158013063645428",
+   "cdn_path": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938169495_1158013616978706_987058984354375093_n.jpg"
+  },
+  {
+   "file": "ig-jul29.jpg",
+   "bytes": 1922362,
+   "w": 3168,
+   "h": 4096,
+   "sha256": "46888c81d5bef604",
+   "verdict": "EXCLUDED — storefront at 6835 (transom number matches) with owners holding 'SALTY JAX SEAFOOD CO. COMING SOON' banner, but building overhead sign reads BIG BANG BOBA (former tenant, photo pre-occupancy 2026-07-29) — signage-mismatch rule; not shipped",
+   "source_url": "https://www.instagram.com/saltyjaxseafoodco/p/DbaGU63OsVS/",
+   "cdn_path": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/759280301_18061380968758273_769832897160140657_n.jpg"
+  },
+  {
+   "file": "ig-nov3.jpg",
+   "bytes": 189077,
+   "w": 1232,
+   "h": 1584,
+   "sha256": "fc471bd5188548d4",
+   "verdict": "EXCLUDED — event poster graphic (Peter Anderson Festival menu flyer), not a shop photo; printed business name is venue 'W.P Sheltons Jewelers'; no Salty Jax wordmark printed; not shipped",
+   "source_url": "https://www.instagram.com/saltyjaxseafoodco/p/DfSSZERhrzH/",
+   "cdn_path": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/875115692_18076469960758273_5156166100522778518_n.jpg"
+  }
+ ]
+}
